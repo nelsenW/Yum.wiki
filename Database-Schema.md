@@ -31,7 +31,6 @@ column name | data type | details
 `restrictions` | string | 
 `location` | string | not null
 `event_type` | string | not null
-
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
