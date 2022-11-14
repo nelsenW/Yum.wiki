@@ -9,6 +9,5 @@ Welcome to the Yum wiki!
 + [Group Members and Work Breakdown](group-members-and-work-breakdown)
 + [Technologies and Technical Challenges](technologies-and-technical-challenges)
 + [Database Schema](database-schema)
-+ [Sample State](sample-state)
 + [Frontend Routes and Components](Frontend-Routes-and-Components)
 + [Wireframe](wireframe)
