@@ -1,10 +1,8 @@
-Yum’s core application is built around the Google Maps API , with a back end built on MongoDB/Express. Map Data and a frontend will be built around the map data and a React Web app.
+Yum’s core application is built around the Google Maps API , with a back end built on MongoDB/Express. Map Data and a frontend will be built around the map data and a React Web app. All data will be visualized using a simple React App having a centric view of a users map.
 
-  ##### APIs: Google Maps, (potentially paypal)
+  ##### APIs: Google Maps, (potentially PayPal)
   ##### Backend: MongoDB/Express
   ##### Frontend: React/Node.js 
-
-All data will be visualized using a simple React App having a centric view of a users map.
 
 ### Technical challenges: 
   - Interaction with google maps API and to create location based events.
