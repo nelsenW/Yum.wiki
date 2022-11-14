@@ -9,5 +9,5 @@
 
 
 #### Bonus Features
-   - [ ] Integrated Paypal/payment API
+   - [ ] Integrated PayPal/payment API
    - [ ] 2-step user verification 
