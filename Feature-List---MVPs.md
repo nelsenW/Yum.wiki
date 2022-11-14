@@ -11,6 +11,8 @@ We will need to:
   * Build a database to store user and browsing data
   * Construct a Web application for visualization of and interaction with the map data and events
 
+
+
 # Features
 
 ## 1. User Authentications: creating new account/ login with account / demo login features
@@ -38,6 +40,8 @@ We will need to:
 * If no keywords was found, bring back to map page.
 
 ## 7.Production README
+
+
 
 # Timeline 
 
