@@ -1,3 +1,4 @@
+#### Features   
    - [ ] Landing page with modal for Login/signup
    - [ ] User authorization: sign up and log in
    - [ ] Saving of user profiles and event data to database
