@@ -41,6 +41,11 @@ We will need to:
 
 ## 7.Production README
 
+## Bonus
+* Integrated PayPal/payment API
+* 2-step user verification 
+
+
 
 
 # Timeline 
