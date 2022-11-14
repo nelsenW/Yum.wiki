@@ -1,0 +1,13 @@
++ `/`
+  + `Splash`
++ `/login`
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
++ `/posts`
+  + `FeedsIndex`
+  + `FeedsIndexItem`
++ `/user/:id/guest_reviews`
+  + `GuestReviewIndex`
++ `/user/:id/host_reviews`
+  + `HostReviewIndex`
