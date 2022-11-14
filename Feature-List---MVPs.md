@@ -1,4 +1,4 @@
-### Yum
+# Yum
 
 Yum is a food sharing app that allows for home cooks to share food when they might cook too much.
 
@@ -11,7 +11,7 @@ We will need to:
   * Build a database to store user and browsing data
   * Construct a Web application for visualization of and interaction with the map data and events
 
-### Features
+# Features
 
 ## 1. User Authentications: creating new account/ login with account / demo login features
 * User can create account and password to log-in/ logout/. 
