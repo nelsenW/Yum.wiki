@@ -15,6 +15,3 @@ All data will be visualized using a simple React App having a centric view of a 
 
 
 
-Technical challenges: 
-
-
