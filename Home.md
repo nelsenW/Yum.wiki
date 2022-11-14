@@ -4,7 +4,7 @@ Welcome to the Yum wiki!
 
 [Yum render.io]() (doesn't work yet)
 
-+ [Feature list](feature-list)
++ [Functionality and MVP](functionality-and-mvp)
 + [Database Schema](database-schema)
 + [Backend Routes](backend-routes)
 + [Sample State](sample-state)
