@@ -1,3 +1,9 @@
+#Group Members
+
+**William Nelsen**,
+**Yan Rivera**,
+**Michael Shih**
+
 # Timeline 
 
 ## Accomplished over the Weekend
